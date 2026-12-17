@@ -1,2 +1,2 @@
-OYES Version 1.0 prototype
-Open index.html in a browser. Keep all three files together. No server or internet required. For GitHub Pages upload index.html, style.css, script.js to the repository root. Enable Pages from the main branch root in Settings. Prices are workshop estimates. Individual mode only. No data collection or persistence. Reloading restarts the game.
+Version 1.3 — 15 stages. Open index.html in Chrome with style.css and script.js in the same folder. No internet required. For hosting upload all three files. No personal data collected. Reload resets the game.
+Version 1.3: maintenance reserve moved to regular transportation expenses; hygiene displayed in Stage 12; home repairs and duplicate report rows removed.
